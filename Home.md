@@ -3,7 +3,7 @@ index.html
 <nav>
   <span class="logo">Logo</span>  
   <ul>
-    <li><a href="./index.html">Home</a></li>
+    <li><a href="./Home">Home</a></li>
     <li><a href="./projects.html">Projects</a></li>
     <li><a href="./About-Me">About Me</a></li>
   </ul>  
