@@ -16,4 +16,4 @@ One of the things I've been curious about is if it is possible to code a questio
 <ins>3 Aug</ins>
 - Already, I've learned that integrating HTML w Python might not be so common, which is why people would use Java
 - Figuring out which question to ask is just as important as looking for an answer.
-- Does any information have to be stored through a 3rd party in order to process it?
+- Does any information have to be stored through a 3rd party in order to process it for output?
