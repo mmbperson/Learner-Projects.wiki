@@ -5,7 +5,7 @@ index.html
   <ul>
     <li><a href="./index.html">Home</a></li>
     <li><a href="./projects.html">Projects</a></li>
-    <li><a href="https://github.com/mmbperson/Learner-Projects/wiki/About-Me">About Me</a></li>
+    <li><a href="./About-Me.html">About Me</a></li>
   </ul>  
 </nav>
 
