@@ -8,7 +8,7 @@ from datetime import date
 today = date.today()
 print('Today is:', today)
 
-progress = input("Which day are you on?\n")
+progress = input('Which day are you on?')
 difference = 100-int(progress)
 goal = today + timedelta(days=difference)
 print('Your estimated to completion date:', goal)
