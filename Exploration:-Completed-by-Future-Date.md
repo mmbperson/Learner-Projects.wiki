@@ -6,12 +6,12 @@ from datetime import timedelta
 from datetime import date
 
 today = date.today()
-print("Today is:", today)
+print('Today is:', today)
 
 progress = input("Which day are you on?\n")
 difference = 100-int(progress)
 goal = today + timedelta(days=difference)
-print("Your estimated to completion date:\n\n", goal)
+print('Your estimated to completion date:', goal)
 ```
 
 ## The Idea
