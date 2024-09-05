@@ -21,7 +21,7 @@ index.html
 <div id="introduction">
 <h2>"Imperfection is beautiful!"</h2>
 <p>Just like how many other folk learning code create a learner page, this is my lil page to explore what I learn about coding.</p>
-<p>I have this housed on <a href="https://www.riahsweirdjourney.com">my main page</a>. And I'm looking forward to seeing what kinds of things I can make happen with this!</p>
+<!-- <p>I have this housed on <a href="https://www.riahsweirdjourney.com">my main page</a>. And -->I'm looking forward to seeing what kinds of things I can make happen with this!</p>
 <p>"Imperfection is beautiful!" because the best ways to figure things out is to play through the process of learning how. :)</p>
 <ul>
 <li><a href="https://www.codecademy.com/learn/paths/full-stack-engineer-career-path">CodeCademy: Full-Stack Engineer</a></li>
