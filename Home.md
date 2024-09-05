@@ -1,3 +1,4 @@
+<!--
 index.html
 <html>
 <nav>
@@ -8,6 +9,7 @@ index.html
     <li><a href="./About-Me">About Me</a></li>
   </ul>  
 </nav>
+-->
 
 <header>
 <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwallpapercave.com%2Fwp%2Fwp6785867.png&f=1&nofb=1&ipt=2bb2f6afe779fd83a9bd6bd6573f48f493f430baf8cbb63242d6231d1ddcd956&ipo=images" alt="Entrapta from She-Ra smiling.">
