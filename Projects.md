@@ -1,4 +1,5 @@
-[GitHub: Learner Projects](https://github.com/mmbperson/Learner-Projects/blob/main/README.md#learner-projects) is where you'll find my projects from classes.
+[GitHub: Learner Projects](https://github.com/mmbperson/Learner-Projects/blob/main/README.md#learner-projects) is where you'll find my projects from classes.  
+*(At some point I'd like to have some of these on my [Interactive Projects](https://github.com/mmbperson/Learner-Projects/wiki/Interactive-Projects) page where people can easily interact with them.)*
 
 Projects I tinker up on my own, I call Explorations. Some Explorations are long term projects, where I'm developing the skill to complete, while others are some quick solutions that I'm able to think through.
 
